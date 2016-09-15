@@ -26,7 +26,7 @@ Add the following text and save:
 
 ```
 FROM ubuntu:14.04
-MAINTAINER Ruslan Strazhnyk <strazhnyk@gmail.com>
+MAINTAINER Ruslan Strazhnyk
 
 RUN locale-gen en_US.UTF-8
 RUN dpkg-reconfigure locales
